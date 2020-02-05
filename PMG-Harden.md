@@ -245,6 +245,10 @@ cp -r clamav-unofficial-sigs-master/config/* /etc/clamav-unofficial-sigs/
 mkdir /var/log/clamav-unofficial-sigs
 cd /etc/clamav-unofficial-sigs
 cat /etc/*release*
+cd /etc/clamav-unofficial-sigs/os
+cp os.debian.conf /etc/clamav-unofficial-sigs/
+cd /etc/clamav-unofficial-sigs/
+mv os.debian.conf os.conf
 ```
 
 Then nano the user conf add the receipt number to do so  wait till you get an email [malware patrol](https://www.malwarepatrol.net/free-guard-upgrade-option/) then go to free 
