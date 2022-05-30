@@ -364,7 +364,8 @@ then were going to add another filter
 ```
 cd /etc/fail2ban/filter.d/
 
-wget https://bitbucket.org/zhb/iredmail/raw/default/iRedMail/samples/fail2ban/filter.d/postfix-pregreet.iredmail.conf
+wget https://raw.githubusercontent.com/iredmail/iRedMail/master/samples/fail2ban/filter.d/postfix-pregreet.iredmail.conf
+
 ```
 
 then edit the jail config
